@@ -2,7 +2,7 @@
 
 A small, cozy birthday surprise built as a single web page. Tap through an envelope, a dark room that lights up, balloons, a cake you cut by swiping, a birthday wish, a photo wall and a letter, with soft music playing.
 
-**Live site:** https://YOUR-USERNAME.github.io/suha-birthday/
+**Live site:** https://hisham313-bo.github.io/HAPPY-BIRTHDAY/
 *(replace with your real link after turning on GitHub Pages)*
 
 ## ✨ What happens
